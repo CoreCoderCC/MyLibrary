@@ -1,0 +1,41 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Order Form</title>
+    <link rel="stylesheet" href="order.css">
+</head>
+<body>
+<div class="form">
+    <div class="inner">
+    <form id="form" method="GET" action="C:\Users\Satyam\Desktop\HTML Projects\pop_up.html">
+        <input class="input" type="text" placeholder="Enter your name" required><br><br><br>
+        <input class="input" type="email" placeholder="Enter your email" required><br><br><br>
+        <input class="input" type="int" placeholder="Enter your mobile no." maxlength="10" pattern="\d{10}" required><br><br><br>
+        <input class="input" type="text" placeholder="Enter your address" required class="address"><br><br><br>
+        <input class="input" type="text" placeholder="Enter landmark" required><br><br>
+        <input type="int" placeholder="Pincode" maxlength="6" pattern="\d{6}" required style="width: 80px; height: 20px; border-radius: 5px;">&nbsp;
+        <select class="select">
+            <option>Lucknow</option>
+            <option>Amethi</option>
+            <option>Azamgarh</option>
+            <option>Varansi</option>
+            <option>Bara Banki</option>
+            <option>Sitapur</option>
+            <option>Mau</option>
+            <option>Gazipur</option>
+            <option>Delhi</option>
+            <option>Mumbai</option>
+            <option>West Bangal</option>
+        </select>
+        <br><br>
+
+        <textarea placeholder="Detailed address..." rows="5" cols="32" style="resize: none; border-radius: 10px;"></textarea><br><br>
+        <button type="submit">Submit</button>
+    </form>
+    </div>
+</div>
+
+</body>
+</html>

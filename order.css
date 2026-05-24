@@ -1,0 +1,36 @@
+
+
+.form{
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    width: 80%;
+    height: 100%;
+    margin: 100px;
+    
+}
+
+.inner{
+    background-color: rgb(132, 148, 162);
+    width: 300px;
+    text-align: center;
+    padding-top:20px;
+    padding-bottom: 20px;
+    border-radius: 20px;
+    box-shadow: 10px 10px 15px rgba(0, 0, 0, 0.3);
+
+}
+.input{
+    width: 250px;
+    height: 25px;
+    border-radius: 10px;
+}
+
+button{
+    border-radius: 5px;
+    background-color: rgb(80, 80, 220);
+    color: white;
+}
+select{
+    border-radius: 5px;
+}

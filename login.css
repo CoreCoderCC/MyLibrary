@@ -1,0 +1,42 @@
+#login{
+    display: block;
+    
+   
+    align-items: center;
+    background-color: rgb(192, 192, 196);
+    height: 400px;
+    width: 300px;
+    border-radius: 20px;
+    box-shadow: 10px 10px 15px rgba(0, 0, 0, 0.3);
+
+    
+    
+}
+body{
+    text-align: center;
+
+}
+.outer{
+    display: flex;
+    justify-content: center;
+    margin-top: 100px;
+}
+button:hover{
+    background-color: blue;
+    color: white;
+    cursor:pointer;
+
+}
+input:hover{
+    background-color: rgb(239, 232, 232);
+    border: 2px solid blue;
+    cursor:text;
+}
+input{
+    width: 80%;
+    height: 20px;
+    border-radius: 5px;
+}
+button{
+    border-radius: 5px;
+}
